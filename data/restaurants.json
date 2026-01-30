@@ -1,0 +1,112 @@
+[
+  {
+    "id": "r1",
+    "name": "국제캠 국밥집",
+    "lat": 37.2428,
+    "lng": 127.0815,
+    "tags": ["한식", "혼밥", "가성비", "국물", "빨리"],
+    "price_band": 1,
+    "rating": 4.4,
+    "rating_count": 210,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스국밥"
+  },
+  {
+    "id": "r2",
+    "name": "매운 닭갈비",
+    "lat": 37.2440,
+    "lng": 127.0832,
+    "tags": ["한식", "매운거", "든든", "2인"],
+    "price_band": 2,
+    "rating": 4.6,
+    "rating_count": 520,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스닭갈비"
+  },
+  {
+    "id": "r3",
+    "name": "캠퍼스 앞 라멘",
+    "lat": 37.2435,
+    "lng": 127.0798,
+    "tags": ["일식", "혼밥", "면", "빨리"],
+    "price_band": 2,
+    "rating": 4.5,
+    "rating_count": 180,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스라멘"
+  },
+  {
+    "id": "r4",
+    "name": "중식 짜장면집",
+    "lat": 37.2419,
+    "lng": 127.0827,
+    "tags": ["중식", "가성비", "혼밥", "면"],
+    "price_band": 1,
+    "rating": 4.2,
+    "rating_count": 95,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스중국집"
+  },
+  {
+    "id": "r5",
+    "name": "파스타 다이닝",
+    "lat": 37.2446,
+    "lng": 127.0809,
+    "tags": ["양식", "데이트", "분위기", "파스타"],
+    "price_band": 3,
+    "rating": 4.3,
+    "rating_count": 130,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스파스타"
+  },
+  {
+    "id": "r6",
+    "name": "돈까스 전문점",
+    "lat": 37.2432,
+    "lng": 127.0841,
+    "tags": ["일식", "혼밥", "든든", "가성비"],
+    "price_band": 2,
+    "rating": 4.5,
+    "rating_count": 260,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스돈까스"
+  },
+  {
+    "id": "r7",
+    "name": "마라탕 집",
+    "lat": 37.2421,
+    "lng": 127.0835,
+    "tags": ["중식", "매운거", "혼밥", "국물"],
+    "price_band": 2,
+    "rating": 4.6,
+    "rating_count": 340,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스마라탕"
+  },
+  {
+    "id": "r8",
+    "name": "샐러드 보울",
+    "lat": 37.2415,
+    "lng": 127.0801,
+    "tags": ["양식", "건강", "혼밥", "가벼움"],
+    "price_band": 2,
+    "rating": 4.1,
+    "rating_count": 80,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스샐러드"
+  },
+  {
+    "id": "r9",
+    "name": "초밥집",
+    "lat": 37.2443,
+    "lng": 127.0820,
+    "tags": ["일식", "데이트", "분위기"],
+    "price_band": 3,
+    "rating": 4.7,
+    "rating_count": 410,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스초밥"
+  },
+  {
+    "id": "r10",
+    "name": "햄버거 브런치",
+    "lat": 37.2439,
+    "lng": 127.0795,
+    "tags": ["양식", "혼밥", "빨리", "가성비"],
+    "price_band": 2,
+    "rating": 4.3,
+    "rating_count": 150,
+    "map_link": "https://www.google.com/maps/search/?api=1&query=경희대국제캠퍼스햄버거"
+  }
+]
